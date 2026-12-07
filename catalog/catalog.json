@@ -1,264 +1,3498 @@
 {
-	"cards": [
-		{
-			"artwork_path": "",
-			"attack": 0,
-			"description": "Deathrattle: Summon a 3/3 Naturalized Citizen and give your minions +2/+1",
-			"draftable": true,
-			"effect": "",
-			"effect_data": {},
-			"health": 2,
-			"id": "custom_1789872480_541",
-			"keywords": [],
-			"mana": 2,
-			"name": "Anchor Baby",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 0
-		},
-		{
-			"artwork_path": "",
-			"attack": 3,
-			"description": "",
-			"draftable": true,
-			"effect": "",
-			"effect_data": {},
-			"health": 3,
-			"id": "custom_1789872876_463",
-			"keywords": [],
-			"mana": 3,
-			"name": "Naturalized Citizen",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 0
-		},
-		{
-			"artwork_path": "",
-			"attack": 0,
-			"description": "At the start of your next turn summon three 2/1 Asylum Seekers.",
-			"draftable": true,
-			"effect": "custom_spell",
-			"effect_data": {
-				"amount": 1.0,
-				"attack": 1.0,
-				"effect": "summon",
-				"effects": [
-					{
-						"amount": 1.0,
-						"attack": 1.0,
-						"effect": "summon",
-						"health": 1.0,
-						"scaling": "none",
-						"summon_card": {
-							"attack": 2.0,
-							"card_id": "custom_1790184128_771",
-							"card_name": "Asylum Seeker",
-							"card_type": 0.0,
-							"description": "",
-							"effect_data": {},
-							"effect_id": "",
-							"health": 1.0,
-							"is_coin": false,
-							"keywords": [],
-							"mana_cost": 1.0,
-							"show_artwork": false,
-							"tribe": "Asylum Seeker"
-						},
-						"summon_card_id": "custom_1790184128_771",
-						"summon_count": 3.0,
-						"target": "none",
-						"timing": "start_next_turn",
-						"trigger": "cast",
-						"version": 2.0
-					}
-				],
-				"health": 1.0,
-				"scaling": "none",
-				"summon_card": {
-					"attack": 2.0,
-					"card_id": "custom_1790184128_771",
-					"card_name": "Asylum Seeker",
-					"card_type": 0.0,
-					"description": "",
-					"effect_data": {},
-					"effect_id": "",
-					"health": 1.0,
-					"is_coin": false,
-					"keywords": [],
-					"mana_cost": 1.0,
-					"show_artwork": false,
-					"tribe": "Asylum Seeker"
-				},
-				"summon_card_id": "custom_1790184128_771",
-				"summon_count": 3.0,
-				"target": "none",
-				"timing": "start_next_turn",
-				"trigger": "cast",
-				"version": 2.0
-			},
-			"health": 1,
-			"id": "custom_1790111099_567",
-			"keywords": [],
-			"mana": 2,
-			"name": "Foreign War",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 1
-		},
-		{
-			"artwork_path": "res://catalog/assets/a7ad4befe7ddc2547decc09e5307d007b4eda7ac02f0af2135e4d19b42088fde.png",
-			"attack": 2,
-			"description": "",
-			"draftable": true,
-			"effect": "",
-			"effect_data": {},
-			"health": 1,
-			"id": "custom_1790184128_771",
-			"keywords": [],
-			"mana": 1,
-			"name": "Asylum Seeker",
-			"show_artwork": true,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 0
-		},
-		{
-			"artwork_path": "",
-			"attack": 0,
-			"description": "Sacrifice your minion with the highest attack and distribute its stats amongst your other minions.",
-			"draftable": true,
-			"effect": "custom_spell",
-			"effect_data": {
-				"amount": 1.0,
-				"attack": 1.0,
-				"effect": "buff",
-				"health": 1.0,
-				"scaling": "none",
-				"target": "friendly_minion",
-				"version": 2.0
-			},
-			"health": 1,
-			"id": "custom_1790184660_091",
-			"keywords": [],
-			"mana": 0,
-			"name": "One for All",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 1
-		},
-		{
-			"artwork_path": "",
-			"attack": 2,
-			"description": "Give friendly minions with 3 or less attack +1/+1 and taunt.",
-			"draftable": true,
-			"effect": "custom_minion",
-			"effect_data": {
-				"amount": 1.0,
-				"attack": 1.0,
-				"effect": "buff",
-				"effects": [
-					{
-						"amount": 1.0,
-						"attack": 1.0,
-						"effect": "buff",
-						"filter_compare": "less_than",
-						"filter_stat": "attack",
-						"filter_value": 3.0,
-						"health": 1.0,
-						"keyword": "taunt",
-						"scaling": "none",
-						"target": "all_other_friendly_minions",
-						"trigger": "battlecry"
-					}
-				],
-				"filter_compare": "less_than",
-				"filter_stat": "attack",
-				"filter_value": 3.0,
-				"health": 1.0,
-				"keyword": "taunt",
-				"scaling": "none",
-				"target": "all_other_friendly_minions",
-				"trigger": "battlecry",
-				"version": 4.0
-			},
-			"health": 3,
-			"id": "custom_1790192691_242",
-			"keywords": [],
-			"mana": 3,
-			"name": "Red Cross",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 0
-		},
-		{
-			"artwork_path": "",
-			"attack": 0,
-			"description": "Give a friendly minion +1/+1 for each other friendly minion you control.",
-			"draftable": true,
-			"effect": "custom_spell",
-			"effect_data": {
-				"amount": 1.0,
-				"attack": 1.0,
-				"effect": "buff",
-				"effects": [
-					{
-						"amount": 1.0,
-						"attack": 1.0,
-						"effect": "buff",
-						"health": 1.0,
-						"scaling": "other_friendly_minions",
-						"target": "friendly_minion",
-						"trigger": "cast",
-						"version": 2.0
-					}
-				],
-				"health": 1.0,
-				"scaling": "other_friendly_minions",
-				"target": "friendly_minion",
-				"trigger": "cast",
-				"version": 2.0
-			},
-			"health": 1,
-			"id": "great_replacement",
-			"keywords": [],
-			"mana": 3,
-			"name": "All for one",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 1
-		},
-		{
-			"artwork_path": "",
-			"attack": 0,
-			"description": "Set a friendly minion's stats to 5/4 and give it Stealth. Draw 2 cards.",
-			"draftable": true,
-			"effect": "custom_spell",
-			"effect_data": {
-				"amount": 1.0,
-				"attack": 5.0,
-				"effect": "buff",
-				"health": 4.0,
-				"scaling": "none",
-				"target": "friendly_minion",
-				"version": 2.0
-			},
-			"health": 1,
-			"id": "temporary_protective_status",
-			"keywords": [],
-			"mana": 4,
-			"name": "Green Card",
-			"show_artwork": false,
-			"summon_sfx": "",
-			"tribe": "",
-			"type": 1
-		}
-	],
-	"schema": 1,
-	"version": "e20e6799022c5783b9df9163c9c5915efd1a2e63ea3c180e5f88ac4c61774eae"
+  "cards": [
+    {
+      "artwork_path": "",
+      "attack": 0,
+      "description": "Deathrattle: Summon a 2/1 AI-Generated Product.\nAt the start of your turn, its Deathrattle summon gains +1/+1.",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "upgrade_deathrattle_summon_each_turn": true,
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "target": "none",
+            "effect": "summon",
+            "scaling": "none",
+            "summon_card_id": "ai_startup_output",
+            "summon_count": 1,
+            "timing": "immediate",
+            "summon_attack_bonus": 0,
+            "summon_health_bonus": 0
+          }
+        ]
+      },
+      "health": 2,
+      "id": "ai_startup",
+      "keywords": [],
+      "mana": 1,
+      "name": "AI Startup",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 0
+    },
+    {
+      "artwork_path": "",
+      "attack": 2,
+      "description": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "health": 1,
+      "id": "ai_startup_output",
+      "keywords": [],
+      "mana": 1,
+      "name": "AI-Generated Product",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 0
+    },
+    {
+      "id": "aipac_politician",
+      "name": "AIPAC",
+      "mana": 3,
+      "type": 0,
+      "attack": 2,
+      "health": 5,
+      "tribe": "",
+      "description": "If you discard this, summon it.",
+      "rarity": "common",
+      "keywords": [
+        "taunt"
+      ],
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "summon_self",
+            "trigger": "discard",
+            "target": "none"
+          }
+        ],
+        "synergy": {
+          "enablers": [],
+          "payoffs": [
+            "discard"
+          ]
+        }
+      },
+      "class": "Outcast"
+    },
+    {
+      "artwork_path": "",
+      "attack": 0,
+      "description": "Deathrattle: Summon a 3/3 Naturalized Citizen. Give your minions +1/+1.",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "target": "none",
+            "effect": "summon",
+            "scaling": "none",
+            "summon_card_id": "naturalized_citizen",
+            "summon_count": 1,
+            "timing": "immediate"
+          },
+          {
+            "trigger": "deathrattle",
+            "target": "all_friendly_minions",
+            "effect": "buff",
+            "scaling": "none",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      },
+      "health": 2,
+      "id": "anchor_baby",
+      "keywords": [],
+      "mana": 2,
+      "name": "Anchor Baby",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 0
+    },
+    {
+      "id": "arcane_missiles",
+      "name": "Jericho Missiles",
+      "class": "Neutral",
+      "type": 1,
+      "mana": 1,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "keywords": [],
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "damage_random_enemies",
+            "target": "none",
+            "amount": 3
+          }
+        ]
+      },
+      "description": "Deal 3 damage split among random enemies.",
+      "draftable": false,
+      "collectible": false,
+      "show_artwork": false
+    },
+    {
+      "artwork_path": "res://catalog/assets/asylum_seeker-source.png",
+      "attack": 2,
+      "description": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "health": 1,
+      "id": "asylum_seeker",
+      "keywords": [],
+      "mana": 1,
+      "name": "Asylum Seeker",
+      "show_artwork": true,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 0
+    },
+    {
+      "id": "bonnie_blue",
+      "name": "Bonnie Blue",
+      "type": 0,
+      "mana": 2,
+      "attack": 1,
+      "health": 3,
+      "description": "After you play a minion, give it +3/+3. It goes Dormant for 1 turn.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "rarity": "legendary",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "after_play_minion",
+            "effect": "buff",
+            "target": "played_minion",
+            "attack": 3,
+            "health": 3
+          },
+          {
+            "trigger": "after_play_minion",
+            "effect": "dormant",
+            "target": "played_minion",
+            "amount": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "class": "Neutral"
+    },
+    {
+      "id": "border_wall",
+      "name": "Border Wall",
+      "type": 0,
+      "mana": 1,
+      "attack": 1,
+      "health": 3,
+      "description": "",
+      "keywords": [
+        "taunt",
+        "cant_attack"
+      ],
+      "tribe": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "collectible": false,
+      "class": "Crusade"
+    },
+    {
+      "id": "carnival_cruise",
+      "name": "Carnival Cruise",
+      "type": 1,
+      "mana": 4,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [],
+        "unfinished": true,
+        "unfinished_reason": "Summoned token removed; replacement effect not specified."
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "change_on_the_floor",
+      "name": "Change on the Floor",
+      "mana": 1,
+      "type": 1,
+      "attack": 0,
+      "health": 1,
+      "tribe": "",
+      "description": "Give your minions +1/+1. Shuffle two Shreds of Time into your deck.",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "buff",
+            "trigger": "cast",
+            "target": "all_friendly_minions",
+            "attack": 1,
+            "health": 1
+          },
+          {
+            "effect": "shuffle",
+            "trigger": "cast",
+            "target": "none",
+            "card_id": "shred_of_time",
+            "amount": 2
+          }
+        ]
+      },
+      "class": "Outcast"
+    },
+    {
+      "id": "chase_money_glitch",
+      "name": "Chase Money Glitch",
+      "type": 1,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Gain 1 Gold this turn.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "mana",
+            "target": "none",
+            "scaling": "none",
+            "amount": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "crusade_comeback_legendary",
+      "name": "Unnamed Legendary",
+      "type": 0,
+      "mana": 6,
+      "attack": 4,
+      "health": 4,
+      "description": "Battlecry: If your hero has less than 15 Health, set it to 40 and refresh your Gold.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "rarity": "legendary",
+      "effect": "custom_minion",
+      "effect_data": {
+        "balance_status": "provisional",
+        "pending_definitions": [
+          "final_name",
+          "cost",
+          "attack",
+          "health",
+          "supports"
+        ],
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "set_hero_health",
+            "amount": 40,
+            "if_health_below": 15,
+            "refresh_mana": true
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "class": "Crusade"
+    },
+    {
+      "id": "crusader_ice",
+      "name": "ICE Agent",
+      "type": 0,
+      "mana": 5,
+      "attack": 3,
+      "health": 3,
+      "tribe": "",
+      "class": "Crusader",
+      "description": "Battlecry: Deport a minion.",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "silence_destroy",
+            "target": "any_minion"
+          }
+        ]
+      },
+      "keywords": [],
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "crusader_pave_low",
+      "name": "Pave Low",
+      "type": 0,
+      "mana": 7,
+      "attack": 6,
+      "health": 6,
+      "tribe": "Machine",
+      "class": "Crusader",
+      "description": "At the end of your turn, deal 2 damage to a random enemy minion.",
+      "draftable": true,
+      "effect": "",
+      "effect_data": {
+        "end_turn_random_damage": 2
+      },
+      "keywords": [],
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "crusader_walmart",
+      "name": "Wal-Mart",
+      "type": 2,
+      "mana": 3,
+      "attack": 0,
+      "health": 2,
+      "tribe": "",
+      "class": "Crusade",
+      "description": "Choose a friendly minion. At the end of your turn, summon a copy if it took damage this turn.",
+      "draftable": true,
+      "effect": "custom_location",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "activate",
+            "effect": "copy_if_damaged_end_turn",
+            "target": "friendly_minion"
+          }
+        ]
+      },
+      "keywords": [],
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "crusader_walmart_shopper",
+      "name": "Walmart Shopper",
+      "type": 0,
+      "mana": 1,
+      "attack": 1,
+      "health": 1,
+      "tribe": "",
+      "class": "Crusader",
+      "description": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "keywords": [],
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "davids_sling",
+      "name": "Little Black Book",
+      "type": 3,
+      "class": "Outcast",
+      "mana": 10,
+      "attack": 1,
+      "health": 3,
+      "description": "Your spells deal double damage. Costs (0) if you control Little St. James.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "effect": "custom_weapon",
+      "effect_data": {
+        "spell_damage_multiplier": 2,
+        "cost_conditions": [
+          {
+            "zone": "board",
+            "card_id": "little_saint_james",
+            "cost": 0
+          }
+        ],
+        "effects": [],
+        "synergy": {
+          "enablers": [
+            "spell_damage",
+            "equipped_black_book"
+          ],
+          "payoffs": []
+        }
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/little_black_book-source.png",
+      "summon_sfx": ""
+    },
+    {
+      "id": "diddy",
+      "name": "Diddy",
+      "type": 0,
+      "mana": 5,
+      "attack": 4,
+      "health": 4,
+      "description": "Battlecry: Give your other minions +1/+1.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "all_other_friendly_minions",
+            "scaling": "none",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "class": "Pharaoh"
+    },
+    {
+      "id": "discard_golem",
+      "name": "Golem",
+      "mana": 1,
+      "type": 0,
+      "attack": 1,
+      "health": 1,
+      "tribe": "",
+      "description": "",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": false,
+      "collectible": false,
+      "is_token": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "",
+      "effect_data": {
+        "effects": []
+      },
+      "class": "Outcast"
+    },
+    {
+      "id": "discord_mod",
+      "name": "Discord Mod",
+      "class": "Neutral",
+      "type": 0,
+      "mana": 3,
+      "attack": 2,
+      "health": 4,
+      "rarity": "common",
+      "keywords": [],
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "after_spell",
+            "effect": "damage_random_enemies",
+            "target": "none",
+            "amount": 2
+          }
+        ],
+        "balance_pending": true,
+        "design_note": "3 mana 2/4 is provisional; user has approved the effect only.",
+        "legendary_package_eligible": true
+      },
+      "description": "After you cast a spell, deal 2 damage split among random enemies.",
+      "draftable": false,
+      "collectible": true,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/discord_mod.jpg"
+    },
+    {
+      "id": "donald_trump",
+      "name": "Zion Don",
+      "type": 0,
+      "mana": 8,
+      "attack": 8,
+      "health": 8,
+      "description": "Battlecry: Spend up to 7 Armor. Summon a 1/3 Border Wall for each Armor spent.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "consume_armor_summon",
+            "target": "none",
+            "amount": 7,
+            "summon_card_id": "border_wall"
+          }
+        ]
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/8815780918e621fc264a175740589d8f5d6f6838458deace9eba895b89dfa6dd.png",
+      "summon_sfx": "",
+      "class": "Crusade",
+      "rarity": "legendary"
+    },
+    {
+      "id": "fact_check",
+      "name": "Fact Check",
+      "type": 1,
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "description": "Silence an enemy minion.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "silence",
+            "target": "enemy_minion",
+            "scaling": "none"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "fall_from_grace",
+      "name": "Fall From Grace",
+      "type": 1,
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "description": "Set an enemy minion to 1/1.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "set_stats",
+            "target": "enemy_minion",
+            "scaling": "none",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "false_flag",
+      "name": "False Flag",
+      "type": 1,
+      "mana": 6,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "description": "Discard your hand. At the start of your next turn, discard your opponent’s hand.",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "discard_hand",
+            "target": "none"
+          },
+          {
+            "trigger": "cast",
+            "effect": "discard_opponent_hand",
+            "target": "none",
+            "timing": "start_next_turn"
+          }
+        ]
+      },
+      "artwork_path": "",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": ""
+    },
+    {
+      "id": "fent_reactor",
+      "name": "Fent Reactor",
+      "type": 2,
+      "mana": 5,
+      "attack": 0,
+      "health": 2,
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "description": "Destroy a minion. Give minions in your hand +1/+1.",
+      "effect": "custom_location",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "activate",
+            "effect": "destroy",
+            "target": "any_minion"
+          },
+          {
+            "trigger": "activate",
+            "effect": "buff",
+            "target": "all_friendly_hand_minions",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      },
+      "artwork_path": "",
+      "show_artwork": true,
+      "summon_sfx": "",
+      "tribe": ""
+    },
+    {
+      "id": "fluffy",
+      "name": "Fluffy",
+      "type": 0,
+      "mana": 1,
+      "attack": 3,
+      "health": 1,
+      "description": "",
+      "keywords": [
+        "rush"
+      ],
+      "tribe": "Beast",
+      "draftable": true,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "res://catalog/assets/sfx/summon/fluffy.mp3",
+      "death_sfx": "res://catalog/assets/sfx/death/fluffy.wav",
+      "attack_sfx": "res://catalog/assets/sfx/attack/fluffy.wav"
+    },
+    {
+      "id": "fly_me_to_the_moon",
+      "name": "Lunar Lander",
+      "class": "Neutral",
+      "type": 0,
+      "mana": 2,
+      "attack": 4,
+      "health": 1,
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/fly_me_to_the_moon-source.png",
+      "summon_sfx": ""
+    },
+    {
+      "artwork_path": "res://catalog/assets/foreign_war.webp",
+      "attack": 0,
+      "description": "At the start of your next turn, summon three 2/1 Asylum Seekers.",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "summon",
+            "scaling": "none",
+            "summon_card_id": "asylum_seeker",
+            "summon_count": 3,
+            "target": "none",
+            "timing": "start_next_turn",
+            "trigger": "cast"
+          }
+        ]
+      },
+      "health": 1,
+      "id": "foreign_war",
+      "keywords": [],
+      "mana": 2,
+      "name": "Foreign War",
+      "show_artwork": true,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 1
+    },
+    {
+      "id": "george_droid",
+      "name": "George Droyd",
+      "type": 0,
+      "mana": 8,
+      "attack": 6,
+      "health": 6,
+      "rarity": "legendary",
+      "keywords": [
+        "taunt",
+        "poisonous"
+      ],
+      "draftable": true,
+      "collectible": true,
+      "description": "Deathrattle: Summon the minions in your hand. They attack random enemies. Discard any that don’t fit.",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "summon_hand_minions_attack",
+            "target": "none"
+          }
+        ]
+      },
+      "artwork_path": "",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": ""
+    },
+    {
+      "id": "ghost_of_charlie_kirk",
+      "name": "Ghost of Charlie Kirk",
+      "class": "Outcast",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "ghost_rider",
+      "name": "fag",
+      "class": "Neutral",
+      "rarity": "common",
+      "type": 0,
+      "mana": 5,
+      "attack": 5,
+      "health": 4,
+      "description": "Deathrattle: Deal 2 damage to the enemy hero.",
+      "keywords": [
+        "rush"
+      ],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "damage_hero",
+            "target": "enemy_hero",
+            "amount": 2,
+            "scaling": "none"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "goth_magician_girl",
+      "name": "Goth Magician Girl",
+      "class": "Neutral",
+      "type": 0,
+      "mana": 4,
+      "attack": 4,
+      "health": 4,
+      "description": "Battlecry: Gain +2/+2 for each spell you've played this turn.",
+      "keywords": [
+        "elusive"
+      ],
+      "tribe": "",
+      "draftable": false,
+      "collectible": true,
+      "rarity": "legendary",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "self",
+            "attack": 2,
+            "health": 2,
+            "scaling": "spells_played_this_turn"
+          }
+        ],
+        "legendary_package_eligible": true
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/magician-girl-dropbox-source.png",
+      "summon_sfx": "res://catalog/assets/sfx/summon/goth_magician_girl.wav",
+      "text_style": {
+        "title": {
+          "wrap": false,
+          "auto_fit": true
+        }
+      }
+    },
+    {
+      "id": "goth_missile_supply",
+      "name": "Care Package",
+      "class": "Neutral",
+      "type": 1,
+      "mana": 2,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "keywords": [],
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "generate",
+            "target": "none",
+            "card_id": "arcane_missiles",
+            "amount": 3
+          }
+        ],
+        "legendary_package_eligible": true
+      },
+      "description": "Add 3 Jericho Missiles to your hand.",
+      "draftable": false,
+      "collectible": true,
+      "show_artwork": false
+    },
+    {
+      "id": "insufferable_streamer",
+      "name": "Insufferable Streamer",
+      "type": 0,
+      "mana": 3,
+      "attack": 2,
+      "health": 3,
+      "description": "Battlecry: Draw a card.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "draw",
+            "target": "none",
+            "scaling": "none",
+            "amount": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "iron_dome",
+      "name": "Iron Dome",
+      "mana": 4,
+      "type": 3,
+      "attack": 4,
+      "health": 3,
+      "tribe": "",
+      "description": "After your hero attacks, discard your highest-Cost card.",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_weapon",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "discard",
+            "trigger": "after_attack",
+            "target": "none",
+            "mode": "highest"
+          }
+        ],
+        "synergy": {
+          "enablers": [
+            "discard"
+          ],
+          "payoffs": []
+        }
+      },
+      "class": "Outcast"
+    },
+    {
+      "id": "jeffrey_epstein",
+      "name": "Epstein",
+      "type": 0,
+      "mana": 10,
+      "attack": 7,
+      "health": 7,
+      "description": "Battlecry: Silence and destroy all other minions. Costs (0) if you wield Little Black Book.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "cost_conditions": [
+          {
+            "zone": "weapon",
+            "card_id": "davids_sling",
+            "cost": 0
+          }
+        ],
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "silence_destroy",
+            "target": "all_other_minions"
+          }
+        ],
+        "synergy": {
+          "enablers": [],
+          "payoffs": [
+            "equipped_black_book"
+          ]
+        }
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/epstein-clean-source.png",
+      "summon_sfx": "",
+      "class": "Outcast",
+      "rarity": "legendary",
+      "collectible": true
+    },
+    {
+      "id": "kamikaze_drone",
+      "name": "Kamikaze Drone",
+      "type": 0,
+      "mana": 2,
+      "attack": 3,
+      "health": 1,
+      "description": "When this attacks a minion, deal 1 less damage to each adjacent minion.",
+      "keywords": [
+        "rush"
+      ],
+      "tribe": "Military",
+      "draftable": true,
+      "effect": "kamikaze_splash",
+      "effect_data": {},
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/kamikaze_drone.png",
+      "summon_sfx": "res://catalog/assets/sfx/summon/kamikaze_drone.wav",
+      "attack_sfx": "res://catalog/assets/sfx/attack/kamikaze_drone.wav",
+      "death_sfx": "res://catalog/assets/sfx/death/kamikaze_drone.wav"
+    },
+    {
+      "id": "little_saint_james",
+      "name": "Little St. James",
+      "type": 2,
+      "mana": 10,
+      "attack": 0,
+      "health": 3,
+      "description": "Summon two random 8-Cost minions. Costs (0) if you control Epstein.\n3 uses. 1-turn cooldown.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_location",
+      "effect_data": {
+        "cost_conditions": [
+          {
+            "zone": "board",
+            "card_id": "jeffrey_epstein",
+            "cost": 0
+          }
+        ],
+        "effects": [
+          {
+            "trigger": "activate",
+            "effect": "summon_random_cost",
+            "target": "none",
+            "amount": 8,
+            "summon_count": 2
+          }
+        ]
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/12858e46f72b7f32427ab424054434a21fc2122c9b2a2a97c913ed5e3f36d629.png",
+      "summon_sfx": "",
+      "class": "Outcast",
+      "collectible": true
+    },
+    {
+      "class": "Crusade",
+      "attack": 0,
+      "health": 1,
+      "type": 1,
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "tribe": "",
+      "effect": "custom_spell",
+      "id": "maga_rally",
+      "name": "MAGA Rally",
+      "mana": 5,
+      "description": "Summon the highest-Cost minion from your hand, then deal 5 damage to it.",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "summon_highest_from_hand",
+            "target": "none",
+            "amount": 5
+          }
+        ]
+      }
+    },
+    {
+      "class": "Crusade",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "tribe": "",
+      "id": "mass_deportation",
+      "name": "Mass Deportation",
+      "type": 1,
+      "mana": 5,
+      "attack": 0,
+      "health": 1,
+      "effect": "custom_spell",
+      "description": "Return minions your opponent summoned last turn to their owners’ hands.",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "return_to_hand",
+            "target": "all_enemy_minions",
+            "filter_summoned": "opponent_last_turn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "milk_maiden",
+      "name": "Milk Maiden",
+      "class": "Crusade",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "mind_ya_business",
+      "name": "Mind Ya Business",
+      "type": 1,
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "description": "Give a friendly minion Stealth.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "keyword",
+            "target": "friendly_minion",
+            "scaling": "none",
+            "keyword": "stealth"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "mormon_missionary",
+      "name": "Mormon Missionary",
+      "class": "Crusade",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "artwork_path": "",
+      "attack": 3,
+      "description": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "health": 3,
+      "id": "naturalized_citizen",
+      "keywords": [],
+      "mana": 3,
+      "name": "Naturalized Citizen",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 0
+    },
+    {
+      "id": "peaceful_protestor",
+      "name": "Peaceful Protestor",
+      "type": 0,
+      "mana": 4,
+      "attack": 3,
+      "health": 2,
+      "description": "At the end of your turn, give minions in your hand +1/+1.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "rarity": "common",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "end_turn",
+            "effect": "buff",
+            "target": "all_friendly_hand_minions",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "class": "Neutral"
+    },
+    {
+      "id": "pharaoh_teen_takeover",
+      "name": "Teen Takeover",
+      "type": 1,
+      "mana": 4,
+      "attack": 0,
+      "health": 1,
+      "description": "At the start of your next turn, summon three Boosted Hellcats.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "target": "none",
+            "effect": "summon",
+            "scaling": "none",
+            "summon_card_id": "boosted_hellcat_token",
+            "summon_count": 3,
+            "timing": "start_next_turn"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "class": "Pharaoh"
+    },
+    {
+      "id": "pharaohs_tomb",
+      "name": "Pharaoh's Tomb",
+      "class": "Crusade",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "artwork_path": "",
+      "attack": 0,
+      "description": "Give your minions with less than 3 Attack +2/+1 and Taunt.",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "attack": 2,
+            "effect": "buff",
+            "filter_compare": "less_than",
+            "filter_stat": "attack",
+            "filter_value": 3,
+            "health": 1,
+            "keyword": "taunt",
+            "scaling": "none",
+            "target": "all_friendly_minions",
+            "trigger": "cast"
+          }
+        ]
+      },
+      "health": 1,
+      "id": "red_cross",
+      "keywords": [],
+      "mana": 3,
+      "name": "NGO",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 1
+    },
+    {
+      "id": "repeat_offender",
+      "name": "Repeat Offender",
+      "type": 0,
+      "mana": 3,
+      "attack": 1,
+      "health": 4,
+      "description": "",
+      "keywords": [
+        "poisonous",
+        "reborn"
+      ],
+      "tribe": "",
+      "draftable": true,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "repeat_offender_returned",
+      "name": "Repeat Offender",
+      "type": 0,
+      "mana": 1,
+      "attack": 2,
+      "health": 1,
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "rival",
+      "name": "Rival",
+      "type": 0,
+      "mana": 1,
+      "attack": 2,
+      "health": 1,
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "school_shooter",
+      "name": "School Shooter",
+      "type": 0,
+      "mana": 5,
+      "attack": 3,
+      "health": 3,
+      "description": "Battlecry: Deal 2 damage to all minions.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "damage",
+            "target": "all_minions",
+            "scaling": "none",
+            "amount": 2
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "seafood_boil",
+      "name": "Seafood Boil",
+      "type": 1,
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "description": "Restore 3 Health to your minions. Draw a card.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "heal",
+            "target": "all_friendly_minions",
+            "scaling": "none",
+            "amount": 3
+          },
+          {
+            "trigger": "cast",
+            "effect": "draw",
+            "target": "none",
+            "scaling": "none",
+            "amount": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "shred_of_time",
+      "name": "Shred of Time",
+      "mana": 0,
+      "type": 1,
+      "attack": 0,
+      "health": 1,
+      "tribe": "",
+      "description": "Casts When Drawn: Deal 3 damage to your hero. Draw a card.",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": false,
+      "collectible": false,
+      "is_token": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "damage_hero",
+            "trigger": "drawn",
+            "target": "friendly_hero",
+            "amount": 3
+          }
+        ],
+        "casts_when_drawn": true
+      },
+      "class": "Outcast"
+    },
+    {
+      "id": "skinhead",
+      "name": "Skinhead",
+      "class": "Crusade",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "spin_the_block",
+      "name": "Spin the Block",
+      "type": 1,
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "description": "Give your minions Windfury this turn.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "keyword",
+            "target": "all_friendly_minions",
+            "scaling": "none",
+            "keyword": "windfury",
+            "duration": "turn"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "standing_on_business",
+      "name": "Standing on Business",
+      "type": 1,
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "description": "Give a friendly minion +2/+2 and Taunt.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "buff",
+            "target": "friendly_minion",
+            "scaling": "none",
+            "attack": 2,
+            "health": 2,
+            "keyword": "taunt"
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "class": "Crusade",
+      "attack": 0,
+      "health": 1,
+      "type": 1,
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/precision_airstrike/background.png",
+      "summon_sfx": "",
+      "tribe": "",
+      "effect": "custom_spell",
+      "id": "strategic_airstrike",
+      "name": "Precision Airstrike",
+      "mana": 3,
+      "description": "Deal 1 damage to all minions. Repeat until a minion dies.",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "repeat_damage_until_death",
+            "target": "none",
+            "amount": 1
+          }
+        ],
+        "synergy": {
+          "enablers": [],
+          "payoffs": [
+            "spell_damage"
+          ]
+        }
+      }
+    },
+    {
+      "id": "stubborn_boomer",
+      "name": "Stubborn Boomer",
+      "type": 0,
+      "mana": 10,
+      "attack": 1,
+      "health": 30,
+      "description": "When this takes damage, gain 1 Armor and give it +1 Attack.",
+      "keywords": [
+        "taunt",
+        "elusive"
+      ],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "after_damage",
+            "effect": "armor",
+            "target": "none",
+            "amount": 1
+          },
+          {
+            "trigger": "after_damage",
+            "effect": "buff",
+            "target": "self",
+            "attack": 1,
+            "health": 0
+          }
+        ]
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/261bff96fa5fcaa6a09b97c140f516da80e16ae92dcd379249cccca40f998051.png",
+      "summon_sfx": "",
+      "class": "Crusade",
+      "collectible": true,
+      "rarity": "legendary"
+    },
+    {
+      "artwork_path": "",
+      "attack": 0,
+      "description": "Set a friendly minion to 5/4 and give it Stealth.",
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "target": "friendly_minion",
+            "effect": "set_stats",
+            "scaling": "none",
+            "attack": 5,
+            "health": 4,
+            "keyword": "stealth"
+          }
+        ]
+      },
+      "health": 1,
+      "id": "temporary_protected_status",
+      "keywords": [],
+      "mana": 4,
+      "name": "Temporary Protected Status",
+      "show_artwork": false,
+      "summon_sfx": "",
+      "tribe": "",
+      "type": 1,
+      "class": "Pharaoh"
+    },
+    {
+      "id": "the_peoples_elbow",
+      "name": "The People's Elbow",
+      "type": 1,
+      "mana": 5,
+      "attack": 0,
+      "health": 1,
+      "description": "Deal 6 damage to a minion. If it dies, deal 2 damage to the enemy hero.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "collectible": true,
+      "rarity": "common",
+      "class": "Neutral",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage_then_hero_if_kill",
+            "target": "any_minion",
+            "amount": 6,
+            "hero_damage": 2
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "underground_tunnels",
+      "name": "Underground Tunnels",
+      "mana": 0,
+      "type": 1,
+      "attack": 0,
+      "health": 1,
+      "tribe": "",
+      "description": "Discover a card from your deck. Make it Temporary.",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "discover_deck",
+            "trigger": "cast",
+            "target": "none",
+            "temporary": true
+          }
+        ]
+      },
+      "class": "Outcast"
+    },
+    {
+      "id": "useful_idiot",
+      "name": "Useful Idiot",
+      "mana": 1,
+      "type": 0,
+      "attack": 1,
+      "health": 2,
+      "tribe": "",
+      "description": "Battlecry: Draw a card.\nDeathrattle: Discard that card.",
+      "rarity": "common",
+      "keywords": [],
+      "draftable": true,
+      "collectible": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "effect": "draw",
+            "trigger": "battlecry",
+            "target": "none",
+            "amount": 1,
+            "track": true
+          },
+          {
+            "effect": "discard_tracked",
+            "trigger": "deathrattle",
+            "target": "none"
+          }
+        ],
+        "synergy": {
+          "enablers": [
+            "discard"
+          ],
+          "payoffs": []
+        }
+      },
+      "class": "Neutral"
+    },
+    {
+      "id": "white_knight",
+      "name": "White Knight",
+      "type": 0,
+      "mana": 2,
+      "attack": 1,
+      "health": 1,
+      "description": "Spell Damage +1\nDeathrattle: Draw a card.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "effect": "custom_minion",
+      "effect_data": {
+        "spell_damage": 1,
+        "legendary_package_eligible": true,
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "draw",
+            "amount": 1
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "collectible": true
+    },
+    {
+      "id": "wigger",
+      "name": "Wigger",
+      "type": 0,
+      "mana": 2,
+      "attack": 2,
+      "health": 2,
+      "description": "Battlecry: Give a friendly minion +1 Attack.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "friendly_minion",
+            "scaling": "none",
+            "attack": 1,
+            "health": 0
+          }
+        ]
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "witch_doctor",
+      "name": "Witch Doctor",
+      "class": "Pharaoh",
+      "type": 0,
+      "mana": 0,
+      "attack": 0,
+      "health": 1,
+      "description": "Effect pending.",
+      "keywords": [],
+      "tribe": "",
+      "draftable": false,
+      "collectible": false,
+      "rarity": "common",
+      "effect": "",
+      "effect_data": {
+        "unfinished": true,
+        "pending_definitions": [
+          "type",
+          "cost",
+          "attack",
+          "health",
+          "effect",
+          "rarity"
+        ],
+        "effects": []
+      },
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "young_astronaut",
+      "name": "Young Astronaut",
+      "type": 0,
+      "mana": 2,
+      "attack": 3,
+      "health": 2,
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "draftable": true,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/3580491484837bd57d0983c4108d6b8e4be0855775eedd621dc8c255eeb7bfca.png",
+      "summon_sfx": "",
+      "class": "Pharaoh"
+    },
+    {
+      "attack": 0,
+      "description": "Give a friendly minion +1/+1 for each other friendly minion you control.",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "attack": 1,
+            "effect": "buff",
+            "health": 1,
+            "scaling": "other_friendly_minions",
+            "target": "friendly_minion",
+            "trigger": "cast"
+          }
+        ]
+      },
+      "health": 1,
+      "id": "custom_1789851411_615",
+      "keywords": [],
+      "mana": 3,
+      "name": "All for One",
+      "artwork_path": "res://catalog/assets/all_for_one-source.jpg",
+      "show_artwork": true,
+      "tribe": "",
+      "type": 1
+    },
+    {
+      "id": "one_for_all",
+      "name": "One for All",
+      "type": 1,
+      "mana": 5,
+      "attack": 0,
+      "health": 1,
+      "keywords": [],
+      "tribe": "",
+      "show_artwork": false,
+      "draftable": true,
+      "effect": "custom_spell",
+      "description": "Destroy a minion. Give its Attack and Health to your minions this turn.",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "destroy_share_stats",
+            "target": "any_minion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vr_chat_couple",
+      "name": "Vr chat couple",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 2,
+      "health": 2,
+      "rarity": "common",
+      "description": "Battlecry: Summon a 2/2 Partner.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "summon",
+            "target": "none",
+            "summon_card_id": "vr_chat_partner",
+            "summon_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "vr_chat_partner",
+      "name": "Partner",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 2,
+      "health": 2,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": false,
+      "draftable": false,
+      "is_token": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "mall_cop",
+      "name": "Mall cop",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 2,
+      "health": 3,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "taunt"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "badass_mech",
+      "name": "Badass mech",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 6,
+      "attack": 7,
+      "health": 7,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "Machine",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "killdozer",
+      "name": "Killdozer",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 7,
+      "attack": 6,
+      "health": 6,
+      "rarity": "rare",
+      "description": "",
+      "keywords": [
+        "rush",
+        "divine_shield"
+      ],
+      "tribe": "Machine",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "divorced_dad",
+      "name": "Divorced Dad",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 4,
+      "health": 3,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "backhoe",
+      "name": "Backhoe",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 4,
+      "health": 5,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "Machine",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "insurrectionist",
+      "name": "Insurrectionist",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 2,
+      "health": 3,
+      "rarity": "common",
+      "description": "Battlecry: Gain +1 Attack for each enemy minion.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "self",
+            "attack": 1,
+            "health": 0,
+            "scaling": "enemy_minions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couch_potato",
+      "name": "Couch potato",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 1,
+      "health": 6,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "taunt",
+        "cant_attack"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "coal_burner",
+      "name": "Coal burner",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 3,
+      "health": 4,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "mudshark",
+      "name": "Mudshark",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 3,
+      "health": 2,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "nightman",
+      "name": "Nightman",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 5,
+      "health": 3,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "stealth"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "pointer",
+      "name": "Pointer",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 1,
+      "health": 2,
+      "rarity": "common",
+      "description": "Battlecry: Give another friendly Beast +1 Attack.",
+      "keywords": [],
+      "tribe": "Beast",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "friendly_minion",
+            "attack": 1,
+            "health": 0,
+            "filter_tribe": "Beast",
+            "exclude_self": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hunting_dog",
+      "name": "Hunting Dog",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 3,
+      "health": 3,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "rush"
+      ],
+      "tribe": "Beast",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "incel_by_choice",
+      "name": "Incel Creep",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 4,
+      "health": 4,
+      "rarity": "common",
+      "description": "Battlecry: If you control no other minions, gain +2/+2.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "battlecry",
+            "effect": "buff",
+            "target": "self",
+            "attack": 2,
+            "health": 2,
+            "condition": "no_other_friendly_minions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "master_queef",
+      "name": "Master queef",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 5,
+      "attack": 6,
+      "health": 5,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "jesus_christ",
+      "name": "Jesus Christ",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 6,
+      "attack": 4,
+      "health": 6,
+      "rarity": "legendary",
+      "description": "At the end of your turn, restore 2 Health to all friendly characters.",
+      "keywords": [
+        "reborn"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/jesus_christ/reference.png",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "end_turn",
+            "effect": "heal",
+            "target": "all_friendly_minions",
+            "amount": 2
+          },
+          {
+            "trigger": "end_turn",
+            "effect": "heal_hero",
+            "target": "friendly_hero",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "the_second_coming",
+      "name": "The second coming",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 0,
+      "health": 1,
+      "rarity": "rare",
+      "description": "Resurrect a random friendly minion with 1 Health.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "resurrect",
+            "target": "none",
+            "amount": 1,
+            "health": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "sins_of_the_forgiven",
+      "name": "Sins of the forgiven",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Restore 6 Health to a friendly minion. Give it Taunt.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "heal",
+            "target": "friendly_minion",
+            "amount": 6
+          },
+          {
+            "trigger": "cast",
+            "effect": "keyword",
+            "target": "friendly_minion",
+            "keyword": "taunt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "the_deadliest_sin",
+      "name": "The deadliest sin",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 0,
+      "health": 1,
+      "rarity": "epic",
+      "description": "Destroy a friendly minion. Deal damage equal to its Attack to all enemy minions.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "sacrifice_damage",
+            "target": "friendly_minion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holding_frame",
+      "name": "Holding frame",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Give a friendly minion +3 Health.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "buff",
+            "target": "friendly_minion",
+            "attack": 0,
+            "health": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "witch_hunt",
+      "name": "Witch Hunt",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Silence an enemy minion, then deal 3 damage to it.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "silence",
+            "target": "enemy_minion"
+          },
+          {
+            "trigger": "cast",
+            "effect": "damage",
+            "target": "enemy_minion",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "no_russian",
+      "name": "No Russian",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 6,
+      "attack": 0,
+      "health": 1,
+      "rarity": "rare",
+      "description": "Deal 5 damage to all minions.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage",
+            "target": "all_minions",
+            "amount": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "quickscope",
+      "name": "Quickscope",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Trap: Destroy the next minion your opponent summons.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "secret": "quickscope",
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "secret",
+            "secret": "quickscope",
+            "target": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scratch_off_ticket",
+      "name": "Scratch off ticket",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Draw a card. If it costs (7) or more, draw 2 more.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "draw_conditional",
+            "target": "none",
+            "amount": 1,
+            "threshold": 7,
+            "bonus": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "flush_em_out",
+      "name": "Flush em out",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Remove Stealth from enemy minions, then deal 2 damage to them.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "remove_keyword",
+            "target": "all_enemy_minions",
+            "keyword": "stealth"
+          },
+          {
+            "trigger": "cast",
+            "effect": "damage",
+            "target": "all_enemy_minions",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "flash_bang",
+      "name": "Flash bang",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Give enemy minions -3 Attack until the start of your next turn.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "suppress_attack",
+            "target": "all_enemy_minions",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "money_spread",
+      "name": "Money Spread",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Draw a card. Give minions in your hand +1 Attack.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "draw",
+            "target": "none",
+            "amount": 1
+          },
+          {
+            "trigger": "cast",
+            "effect": "buff",
+            "target": "all_friendly_hand_minions",
+            "attack": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "record_profits",
+      "name": "Record profits",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Draw 3 cards.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "draw",
+            "target": "none",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "tax_evasion",
+      "name": "Tax evasion",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Return a friendly minion to your hand. It costs (2) less.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "return_to_hand",
+            "target": "friendly_minion",
+            "cost_reduction": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "capital_gains",
+      "name": "Capital gains",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "Give a friendly minion +1/+1 for each card in your hand, up to +5/+5.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "buff",
+            "target": "friendly_minion",
+            "attack": 1,
+            "health": 1,
+            "scaling": "hand_cards",
+            "cap": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "intervention",
+      "name": "Intervention",
+      "type": 3,
+      "class": "Neutral",
+      "mana": 5,
+      "attack": 5,
+      "health": 2,
+      "rarity": "rare",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "gas_station_smoke_shop",
+      "name": "Gas station smoke shop",
+      "type": 2,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 0,
+      "health": 3,
+      "rarity": "common",
+      "description": "Draw a card. Deal 2 damage to your hero.\n3 uses. 1-turn cooldown.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_location",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "activate",
+            "effect": "draw",
+            "target": "none",
+            "amount": 1
+          },
+          {
+            "trigger": "activate",
+            "effect": "damage_hero",
+            "target": "friendly_hero",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "pager_bombs",
+      "name": "Pager Bombs",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "description": "At the start of your next turn, deal 1 damage to enemy minions in hand and in play.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage_enemy_board_and_hand",
+            "amount": 1,
+            "target": "none",
+            "timing": "start_next_turn",
+            "delay_turns": 1
+          }
+        ]
+      },
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/9090315a8b89c3b28e3aa99347acf3495f74c602cff3cf8cd902d1c962bea1be.png"
+    },
+    {
+      "id": "unsolicited_dms",
+      "name": "Unsolicited DMs",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "description": "Deal 3 damage split among random enemies.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/a51f845356803151a4d61ae1982caa139053d99e4d1f2ab7e30b9120902c673a.png",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage_random_enemies",
+            "target": "none",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "ratio_ritual",
+      "name": "Ratio Ritual",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 4,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "description": "Deal 6 damage to an enemy.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/3973befba9dd68cf0b7aa4317b8b7c8c486c0f9032de4c0ca3466c091c8dcb2a.png",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage_character",
+            "target": "enemy_character",
+            "amount": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "mandatory_volunteer",
+      "name": "Mandatory Volunteer",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 2,
+      "attack": 2,
+      "health": 2,
+      "rarity": "common",
+      "description": "Deathrattle: Summon a 1/1 Stand-In.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/61be72f9384c41e9db902e3522d2de67ea8a55a4a91ef5cea2c7e3d1dc012f74.png",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "summon",
+            "target": "none",
+            "summon_card_id": "mandatory_volunteer_stand_in",
+            "summon_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "mandatory_volunteer_stand_in",
+      "name": "Stand-In",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 1,
+      "health": 1,
+      "rarity": "common",
+      "description": "",
+      "keywords": [],
+      "tribe": "",
+      "collectible": false,
+      "draftable": false,
+      "is_token": true,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/1b5a0a1669bc67bed356fbea261106f9897f22b3a8c5f6756df551b93bf40e58.png",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "exit_interview",
+      "name": "Exit Interview",
+      "type": 1,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 0,
+      "health": 0,
+      "rarity": "common",
+      "description": "Destroy a friendly minion. Draw a card.",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/791c07df9115c664dd71ee71dcba297d9b74d1887674dbad9bd99bf67d422575.png",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "destroy",
+            "target": "friendly_minion"
+          },
+          {
+            "trigger": "cast",
+            "effect": "draw",
+            "target": "none",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "boosted_hellcat",
+      "name": "Boosted Hellcat",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 3,
+      "health": 2,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "rush",
+        "lifesteal"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": true,
+      "artwork_path": "res://catalog/assets/77f46fea13e923bf4dcf6d07135bb756c51c4b8f04546912f36b90238f113e94.png",
+      "summon_sfx": "res://catalog/assets/620b2d91d9eb51bd0ef89e5a41174d7be2eb41a3ffe7d0affa82e7acfbf92c7f.mp3",
+      "attack_sfx": "res://catalog/assets/5330b5e8a9c64a8a6679bb50a5e394d21de7b7e7c3e077f61a89fe48921ede2d.mp3",
+      "death_sfx": "res://catalog/assets/0a30b4fb90dce7417b93463a1afb99a378d150503dbb343769980d5e7282d3d3.wav",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "boosted_hellcat_token",
+      "name": "Boosted Hellcat",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 3,
+      "attack": 2,
+      "health": 1,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "rush"
+      ],
+      "tribe": "",
+      "collectible": false,
+      "draftable": false,
+      "is_token": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "res://catalog/assets/620b2d91d9eb51bd0ef89e5a41174d7be2eb41a3ffe7d0affa82e7acfbf92c7f.mp3",
+      "attack_sfx": "res://catalog/assets/5330b5e8a9c64a8a6679bb50a5e394d21de7b7e7c3e077f61a89fe48921ede2d.mp3",
+      "death_sfx": "res://catalog/assets/0a30b4fb90dce7417b93463a1afb99a378d150503dbb343769980d5e7282d3d3.wav",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "unskippable_ad",
+      "name": "Folded Fiend",
+      "type": 0,
+      "class": "Neutral",
+      "mana": 1,
+      "attack": 1,
+      "health": 1,
+      "rarity": "common",
+      "description": "",
+      "keywords": [
+        "taunt",
+        "poisonous"
+      ],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "effect": "",
+      "effect_data": {},
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": ""
+    },
+    {
+      "id": "urban_board_sweep",
+      "name": "Board Sweep",
+      "mana": 3,
+      "description": "Deal 2 damage to all enemies.",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "damage",
+            "target": "all_enemies",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_health_reset",
+      "name": "Health Reset",
+      "mana": 2,
+      "description": "Set all minions to 1 Health.",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "effect": "set_health",
+            "target": "all_minions",
+            "health": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "serial_shoplifter",
+      "name": "Serial Shoplifter",
+      "mana": 2,
+      "description": "Deathrattle: Give a random minion in your hand +1/+1.",
+      "type": 0,
+      "class": "Neutral",
+      "attack": 1,
+      "health": 3,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "buff",
+            "target": "random_friendly_hand_minion",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_handbuffer",
+      "name": "Hand Buffer",
+      "mana": 2,
+      "attack": 1,
+      "health": 3,
+      "keywords": [],
+      "description": "Deathrattle: Give a random minion in your hand +1/+1.",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "buff",
+            "target": "random_friendly_hand_minion",
+            "attack": 1,
+            "health": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_taunt_draw",
+      "name": "Black Hebrew Israelite",
+      "mana": 3,
+      "attack": 2,
+      "health": 3,
+      "keywords": [
+        "taunt"
+      ],
+      "description": "Deathrattle: Draw a minion.",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "draw_minion",
+            "target": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_rush_damage",
+      "name": "Rush Damage",
+      "mana": 4,
+      "attack": 3,
+      "health": 4,
+      "keywords": [
+        "rush"
+      ],
+      "description": "Deathrattle: Deal 2 damage to a random enemy minion.",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "deathrattle",
+            "effect": "damage",
+            "target": "random_enemy_minion",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_reborn_threat",
+      "name": "Reborn Threat",
+      "mana": 5,
+      "attack": 4,
+      "health": 5,
+      "keywords": [
+        "reborn"
+      ],
+      "description": "",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
+      "id": "imported_hellfire",
+      "name": "Hellfire",
+      "mana": 3,
+      "description": "Deal 3 damage to all characters.",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "timing": "immediate",
+            "scaling": "none",
+            "effect": "damage",
+            "target": "all_characters",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "imported_frost_nova",
+      "name": "Frost Nova",
+      "mana": 3,
+      "description": "Freeze all enemy minions.",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "timing": "immediate",
+            "scaling": "none",
+            "effect": "freeze",
+            "target": "all_enemy_minions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imported_lightning_storm",
+      "name": "Lightning Storm",
+      "mana": 3,
+      "description": "Deal 3 damage to all enemy minions. Overload: (1)",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "rare",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "timing": "immediate",
+            "scaling": "none",
+            "effect": "damage",
+            "target": "all_enemy_minions",
+            "amount": 3,
+            "overload": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "imported_flamestrike",
+      "name": "Flamestrike",
+      "mana": 7,
+      "description": "Deal 5 damage to all enemy minions.",
+      "type": 1,
+      "class": "Neutral",
+      "attack": 0,
+      "health": 1,
+      "rarity": "common",
+      "keywords": [],
+      "tribe": "",
+      "collectible": true,
+      "draftable": true,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_spell",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "cast",
+            "timing": "immediate",
+            "scaling": "none",
+            "effect": "damage",
+            "target": "all_enemy_minions",
+            "amount": 5
+          }
+        ]
+      }
+    }
+  ],
+  "schema": 1,
+  "version": "9936cc82d4a0ac3951e064caafaf4b449f0c90e0d21270e7be02e72685d12331"
 }
