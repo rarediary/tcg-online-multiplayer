@@ -15,8 +15,7 @@ static func load_catalog() -> bool:
 	if not data is Dictionary or int(data.get("schema", 0)) != 1 or not data.get("cards") is Array:
 		error_message = "Unsupported card catalog schema."
 		return false
-	var normalized = JSON.parse_string(JSON.stringify(data.cards, "", true))
-	var expected := JSON.stringify(normalized, "", true).sha256_text()
+	var expected := JSON.stringify(_canonical_numbers(data.cards), "", true).sha256_text()
 	if str(data.get("version", "")) != expected or data.cards.is_empty():
 		error_message = "Invalid card catalog checksum or empty catalog."
 		return false
@@ -35,6 +34,7 @@ static func load_catalog() -> bool:
 			"attack": int(value.get("attack", 0)), "health": int(value.get("health", 1)),
 			"show_artwork": bool(value.get("show_artwork", false)),
 			"draftable": bool(value.get("draftable", true)), "is_coin": false,
+			"collectible": bool(value.get("collectible", value.get("draftable", true))) and not bool(value.get("is_token", false)),
 			"description": str(value.get("description", "")), "tribe": str(value.get("tribe", "")),
 			"effect_id": str(value.get("effect", "")),
 			"effect_data": value.get("effect_data", {}).duplicate(true),
@@ -55,8 +55,24 @@ static func validate_deck(records: Array) -> Dictionary:
 		if not value is Dictionary or str(value.get("catalog_version", "")) != version or version.is_empty():
 			return {"error": "Card catalog mismatch. Both players and the server need the same release.", "records": clean}
 		var card := get_card(str(value.get("card_id", "")))
-		if card.is_empty() or not bool(card.get("draftable", true)):
+		if card.is_empty() or not bool(card.get("collectible", false)):
 			return {"error": "Your deck contains an unknown or non-deckable card.", "records": clean}
 		# Never accept gameplay definitions from a player.
 		clean.append(card)
 	return {"error": "", "records": clean}
+
+# Normalize JSON integral floats like the canonical client and Node backend.
+static func _canonical_numbers(value):
+	if value is Array:
+		var result: Array = []
+		for child in value:
+			result.append(_canonical_numbers(child))
+		return result
+	if value is Dictionary:
+		var result: Dictionary = {}
+		for key in value:
+			result[key] = _canonical_numbers(value[key])
+		return result
+	if value is float and is_finite(value) and value == floor(value) and abs(value) <= 9007199254740991.0:
+		return int(value)
+	return value

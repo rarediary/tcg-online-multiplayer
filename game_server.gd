@@ -186,6 +186,7 @@ func _request_network_end_turn() -> void:
 		_broadcast_snapshot()
 		return
 
+	_resolve_stat_matching_end_turn(side)
 	for state in boards[side]:
 		if state is Dictionary:
 			state["attack_ready"] = false
@@ -527,6 +528,26 @@ func _summon_from_effect(side: int, effect_data: Dictionary) -> void:
 		if boards[side].size() >= BOARD_LIMIT:
 			break
 		boards[side].append(_new_card_state(definition))
+
+
+# Only source-stat summons opt into this legacy server end-turn path.
+func _resolve_stat_matching_end_turn(side: int) -> void:
+	for source in boards[side].duplicate():
+		if boards[side].size() >= BOARD_LIMIT:
+			return
+		if not source is Dictionary or int(source.get("current_health", 0)) <= 0 or bool(source.get("silenced", false)) or int(source.get("dormant_turns", 0)) > 0:
+			continue
+		for effect in _effects_for_trigger(_definition(source), "end_turn"):
+			if str(effect.get("effect", "")) != "summon" or not bool(effect.get("match_source_stats", false)):
+				continue
+			var definition := _summon_definition(effect)
+			if definition.is_empty() or bool(definition.get("collectible", true)) or int(definition.get("card_type", -1)) != 0:
+				continue
+			definition["attack"] = int(source.get("current_attack", 0))
+			definition["health"] = int(source.get("current_health", 0))
+			boards[side].append(_new_card_state(definition))
+			if boards[side].size() >= BOARD_LIMIT:
+				return
 
 
 func _resolve_scheduled_summons(side: int) -> void:

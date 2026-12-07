@@ -3279,6 +3279,61 @@
       }
     },
     {
+      "id": "urban_copycat",
+      "name": "Copycat",
+      "mana": 5,
+      "attack": 2,
+      "health": 3,
+      "keywords": [
+        "taunt"
+      ],
+      "description": "At the end of your turn, summon a minion with this minion's Attack and Health.",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": true,
+      "draftable": false,
+      "is_token": false,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "custom_minion",
+      "effect_data": {
+        "effects": [
+          {
+            "trigger": "end_turn",
+            "effect": "summon",
+            "target": "none",
+            "summon_card_id": "urban_copycat_double",
+            "summon_count": 1,
+            "match_source_stats": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_copycat_double",
+      "name": "Copycat Double",
+      "mana": 1,
+      "attack": 0,
+      "health": 1,
+      "keywords": [],
+      "description": "",
+      "type": 0,
+      "class": "Neutral",
+      "rarity": "common",
+      "tribe": "",
+      "collectible": false,
+      "draftable": false,
+      "is_token": true,
+      "show_artwork": false,
+      "artwork_path": "",
+      "summon_sfx": "",
+      "effect": "",
+      "effect_data": {}
+    },
+    {
       "id": "urban_taunt_draw",
       "name": "Black Hebrew Israelite",
       "mana": 3,
@@ -3494,5 +3549,5 @@
     }
   ],
   "schema": 1,
-  "version": "9936cc82d4a0ac3951e064caafaf4b449f0c90e0d21270e7be02e72685d12331"
+  "version": "590da1ebb128c1441a5c999c91b76fd0570acc1c0613ea7d0524ef51caa0296c"
 }
